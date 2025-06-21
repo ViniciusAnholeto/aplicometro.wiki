@@ -4,7 +4,7 @@
 
 Vamos definir os erros que poderão ser retornados da API. 
 
-Para isso vou utilizar códigos de erro unicos para cada um dos erros, para facilitar o debug sempre que uma exceção for lançada.
+Para isso utilizamos códigos de erro unicos para cada um dos erros, para facilitar o debug sempre que uma exceção for lançada.
 
 O padrão para código de erros será:
 
