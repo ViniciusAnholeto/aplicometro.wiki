@@ -14,9 +14,9 @@ ex: APL-USR-999
 
 Ou seja, 
 
-APL = Aplicômetro
-USR = Domínio Usuarios
-999 = Codigo do erro
+APL = Aplicômetro  
+USR = Domínio Usuarios  
+999 = Codigo do erro  
 
 ***
 
